@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadastro | Planner Acadêmico</title>
+<link rel="stylesheet" href="CSS/style.css">
+<link rel="shortcut icon" href="Image/Icone.png" type="image/x-icon">
+</head>
+<body class="auth-body">
+<div class="auth-card">
+  <h1 class="auth-title">Criar conta</h1>
+  <p class="auth-subtitle">Cadastre-se para usar o planner</p>
+
+  <form id="registerForm" class="auth-form" novalidate autocomplete="off">
+    <div class="field">
+      <label for="regName">Nome</label>
+      <input id="regName" type="text" autocomplete="off">
+      <p id="regNameError" class="auth-error"></p>
+    </div>
+
+    <div class="field">
+      <label for="regEmail">E-mail</label>
+      <input id="regEmail" type="email" autocomplete="off">
+      <p id="regEmailError" class="auth-error"></p>
+    </div>
+
+    <div class="field">
+      <label for="regPassword">Senha</label>
+      <input id="regPassword" type="password" autocomplete="new-password">
+      <p id="regPasswordError" class="auth-error"></p>
+      <ul class="password-rules">
+        <li id="rule-length">Mínimo 8 caracteres</li>
+        <li id="rule-upper">Pelo menos 1 letra maiúscula</li>
+        <li id="rule-number">Pelo menos 1 número</li>
+        <li id="rule-special">Pelo menos 1 caractere especial</li>
+      </ul>
+    </div>
+
+    <div class="field">
+      <label for="regConfirm">Confirmar senha</label>
+      <input id="regConfirm" type="password" autocomplete="new-password">
+      <p id="regConfirmError" class="auth-error"></p>
+    </div>
+
+    <button type="submit" class="btn btn-primary full-width">Cadastrar</button>
+
+    <p class="auth-extra">
+      Já tem conta?
+      <a href="index.html" target="_self">Fazer login</a>
+    </p>
+
+    <p id="registerError" class="auth-error"></p>
+    <p id="registerSuccess" class="auth-success"></p>
+  </form>
+</div>
+<script src="JS/login.js"></script>
+</body>
+</html>

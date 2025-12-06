@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planner Acadêmico</title>
+<link rel="stylesheet" href="CSS/style.css">
+<link rel="shortcut icon" href="Image/Icone.png" type="image/x-icon">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <h1 class="logo">Planner Acadêmico</h1>
+  </div>
+  <div class="topbar-right">
+    <span id="welcomeUser" class="user-label"></span>
+    <button id="btnNovaTarefa" class="btn btn-primary">Nova tarefa</button>
+    <button id="btnNovaNota" class="btn btn-outline">Nova nota</button>
+    <button id="btnLogout" class="btn btn-ghost">Sair</button>
+  </div>
+</header>
+
+<main class="main">
+  <section class="card">
+    <div class="section-header">
+      <h2 class="section-title">Agenda Semanal</h2>
+      <div class="week-nav">
+        <button id="prevWeek" class="week-nav-btn">← Semana anterior</button>
+        <span id="weekLabel" class="week-current-label"></span>
+        <button id="nextWeek" class="week-nav-btn">Próxima semana →</button>
+      </div>
+    </div>
+    <div id="weekGrid" class="week-grid"></div>
+  </section>
+
+  <section class="card" id="tasksSection">
+    <h2 class="section-title">Lista de Tarefas</h2>
+    <form id="taskForm">
+      <div class="task-form-row">
+        <div class="field">
+          <label for="taskTitle">Título da tarefa</label>
+          <input id="taskTitle" type="text" placeholder="Título da tarefa" required>
+        </div>
+        <div class="field field-small">
+          <label for="taskDate">Data</label>
+          <input id="taskDate" type="date">
+        </div>
+        <div class="field field-small">
+          <label for="taskPriority">Prioridade</label>
+          <select id="taskPriority">
+            <option value="n" selected>Normal</option>
+            <option value="a">Alta</option>
+            <option value="b">Baixa</option>
+          </select>
+        </div>
+        <div class="field field-button">
+          <label>&nbsp;</label>
+          <button type="submit" class="btn btn-primary full-width">Adicionar</button>
+        </div>
+      </div>
+    </form>
+    <div id="tasksList" class="tasks-list"></div>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Blocos de Notas</h2>
+    <div id="notesBox"></div>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Dicas rápidas de estudo</h2>
+    <ul id="tipsList" class="tips-list"></ul>
+    <p id="tipsError" class="auth-error"></p>
+  </section>
+</main>
+
+<script src="JS/planner.js"></script>
+</body>
+</html>

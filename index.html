@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login | Planner Acadêmico</title>
+<link rel="stylesheet" href="CSS/style.css">
+<link rel="shortcut icon" href="Image/Icone.png" type="image/x-icon">
+</head>
+<body class="auth-body">
+<div class="auth-card">
+  <h1 class="auth-title">Planner Acadêmico</h1>
+  <p class="auth-subtitle">Faça login para organizar seus estudos</p>
+
+  <form id="loginForm" class="auth-form" novalidate autocomplete="off">
+    <div class="field">
+      <label for="loginEmail">E-mail</label>
+      <input id="loginEmail" type="email" autocomplete="off">
+      <p id="loginEmailError" class="auth-error"></p>
+    </div>
+
+    <div class="field">
+      <label for="loginPassword">Senha</label>
+      <input id="loginPassword" type="password" autocomplete="new-password">
+      <p id="loginPasswordError" class="auth-error"></p>
+    </div>
+
+    <button type="submit" class="btn btn-primary full-width">Entrar</button>
+
+    <p class="auth-extra">
+      Não tem conta?
+      <a href="cadastro.html" target="_self">Cadastre-se</a>
+    </p>
+
+    <p id="loginError" class="auth-error"></p>
+  </form>
+</div>
+<script src="JS/login.js"></script>
+</body>
+</html>
